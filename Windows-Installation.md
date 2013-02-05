@@ -1,3 +1,7 @@
+### Prerequisites
+
+Follow the installation instructions for GRIP at https://github.com/golems/grip/wiki/Windows-Installation
+
 ### GRIP Samples Source
 
 If you have a GIT client installed, clone the GRIP Samples repository from https://github.com/golems/grip-samples.git
