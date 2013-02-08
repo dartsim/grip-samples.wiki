@@ -4,9 +4,13 @@ Follow the installation instructions for GRIP at https://github.com/golems/grip/
 
 ### GRIP Samples Source
 
-If you have a GIT client installed, clone the GRIP Samples repository from https://github.com/golems/grip-samples.git
+##### Using GIT
 
-Otherwise, you can download the sources as a zip file: https://github.com/golems/grip-samples/archive/master.zip
+If you have a GIT client installed, clone the DART repository from https://github.com/golems/grip-samples.git. Checkout the tagged version with the same version number as the DART and GRIP versions you installed.
+
+##### Download as zip file
+
+Go to https://github.com/golems/grip-samples/tags and download the source code for the same version number as the DART and GRIP versions you installed. Unpack it.
 
 ### Generate Project Files
 
