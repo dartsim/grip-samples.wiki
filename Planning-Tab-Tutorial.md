@@ -8,11 +8,11 @@ Click on "Planning Tab" on the bottom of the GRIP interface to see the custom in
 
 Click "Show Start" to see the predefined start configuration for the planning problem. Do the same for "Show Goal". Click "Do Planning" to start the planning process. The planner plans a path for the right arm only. The window is going to be unresponsive while the planning is in process. Once the planning is done click the "Start Simulation" button in the tool bar on the top. Now the full dynamics of the robot are simulated while the controller is applying torques to the joints to follow the planned trajectory. On the right there are two boxes containing numbers. The left one shows the current simulation time. The right one shows the factor by how much simulation time is slowed down compared to real time. Press the "Stop Simulation" button in the tool bar once you have seen enough.
 
-##### Push objects
+##### Pushing objects
 
 Restart the "planningTab" application and reload the world as described above. (This is necessary because the example does not yet reset things correctly when planning multiple times.)
 
-Click "Do Planning". Once the planning is done, click "Relocate objects". This moves the two cubes on the table into the path of the robot arm. Click "Start Simulation". The arm moves and pushes the objects out of the way.
+Click "Do Planning". Once the planning is done, click "Relocate objects". This moves the two cubes on the table into the path of the robot arm. Since the path was planned before the objects were moved, the robot arm is not going to avoid them. Click "Start Simulation". The arm moves and pushes the objects out of the way.
 
 ##### Changing the planning problem
 
