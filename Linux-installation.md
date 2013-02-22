@@ -13,3 +13,4 @@ Follow the installation instructions for GRIP at https://github.com/golems/grip/
 #### If you installed Dart and Grip from source
 
       git clone git://github.com/golems/grip-samples.git
+      cd grip-samples; git submodule init; git submodule update; cd ..;
