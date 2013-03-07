@@ -19,8 +19,6 @@ The manipulationTab example shows how to test any implemented manipulation techn
 
 8. Once the planner returns - should take less than 3 secs-, you can click the **_Play_** button located in the top part of the interface to start the dynamic simulation.
 
-9. Refer to the [[Planning Tab Tutorial]] for general instructions on how to save videos of the simulation results.
-
 ***
 
 ### General Notes
