@@ -26,6 +26,6 @@ The manipulationTab example shows how to test any implemented manipulation techn
 
 * To test the manipulation technique on different target objects, open the **_manipulationTab_World.urdf_** in a text editor. Uncomment any of the included urdf models. Please only limit the number of objects to grasp to 1 as the inverse Jacobian does not check for collisions in the motion path.
 
-* The file **_manipulationTab_World_wheel.urdf _** contains a model of a car's driving wheel. The robot will try to grab and pull such wheel in order to make it spin. 
+* The file **_manipulationTab_World_wheel.urdf_** contains a model of a car's driving wheel. The robot will try to grab and pull such wheel in order to make it spin. 
 
 * Feel free to explore the source code for implementation details. 
