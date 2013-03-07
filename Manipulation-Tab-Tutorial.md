@@ -7,7 +7,7 @@ The manipulationTab example shows how to test any implemented manipulation techn
 
 2. Load one of the two specified world files located in the _**scenes**_ folder by choosing **File | Load** from the menu or clicking the **Load** button in the tool bar.
 
-3. Click on _**Manipulation**_ on the bottom of the GRIP interface to see the custom interface created by this example app. It has 6 buttons and a check box option.
+3. Click on _**Manipulation**_ on the bottom of the GRIP interface to see the custom interface created for this example app. It has 6 buttons and a check box option.
 
 4. Click _**Set Predef Start**_ to set the predefined start configuration for the grasping problem. This will set the robot's right arm to a predefined configuration. To set a custom start configuration, move to the Inspector tab and change the robot's joint values to the desired values. Then, click on **_Set Custom Start_** to store such configuration.
 
@@ -18,7 +18,9 @@ The manipulationTab example shows how to test any implemented manipulation techn
 7. Click _**Plan Grasping**_ to start the _offline_ grasping process. The robot's arm will be moved to the calculated grasping point via an inverse Jacobian. Once there, the hand will be closed until most of the links are in collision with the target object. The robot will move the grasped object to different locations and it will open its hand at the end in order to drop the object.
 
 8. Once the planner returns - should take less than 3 secs-, you can click the **_Play_** button located in the top part of the interface to start the dynamic simulation.
- 
+
+9. Refer to the [[Planning Tab Tutorial]] for general instructions on how to save videos of the simulation results.
+
 ***
 
 ### General Notes
