@@ -28,4 +28,6 @@ The manipulationTab example shows how to test any implemented manipulation techn
 
 * The file **_manipulationTab_World_wheel.urdf_** contains a model of a car's driving wheel. The robot will try to grab and pull such wheel in order to make it spin. For this world, select either the **handle** or **base** nodes in the tree view as the target object.
 
+* You will be able to see the Grasp markers only after pressing Plan Grasping-and clicking on the check-box-, as this call will calculate such markers.
+
 * Feel free to explore the source code for implementation details. 
