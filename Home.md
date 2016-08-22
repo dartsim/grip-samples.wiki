@@ -2,4 +2,4 @@ For installation instructions see the [GRIP Wiki](https://github.com/golems/grip
 
 [[Planning Tab Tutorial]]
 
-[[Manipulation Tab Tutorial]]fdghjklñ
+[[Manipulation Tab Tutorial]]
